@@ -39,7 +39,6 @@ Two questions follow:
 | 300 neurons | 4% | none; more accurate |
 | clip outputs to the training range | 0% | relies on the system living in a box |
 
-These rates come from 50 reservoirs per setting and should be confirmed with more.
 
 ## The network: 50 Rössler oscillators
 
